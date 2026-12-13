@@ -51,7 +51,7 @@ export const focusCard: FocusCard = {
   eyebrow: 'Current Focus',
   title: 'Learning core technical skills through steady hands-on work.',
   description:
-    'This portfolio is a simple introduction to my background, interests, and the projects I am using to improve as a student.',
+    'Exploring how devices find each other, share data, and make the internet work.',
   stats: [
     {
       label: 'Academic path',
@@ -70,7 +70,7 @@ export const focusCard: FocusCard = {
 
 export const aboutContent: AboutContent = {
   eyebrow: 'About',
-  title: 'A student portfolio focused on learning, growth, and real projects.',
+  title: 'Learning by building, exploring, and staying curious.',
   summary:
     'I am building my foundation as an engineer by working on projects, improving my technical understanding, and learning how to apply concepts beyond the classroom.',
   northStarLabel: 'North Star',
@@ -80,14 +80,14 @@ export const aboutContent: AboutContent = {
 
 export const skillsSection: SkillsSection = {
   eyebrow: 'Skills',
-  title: 'Areas I am studying and improving through practice.',
+  title: 'Networking fundamentals I am learning and exploring.',
   skills: [
-    'CSE with AIML specialization',
-    'AI and machine learning fundamentals',
-    'Computer networks',
-    'Cybersecurity interest',
-    'Project-based learning',
-    'Problem solving and continuous improvement',
+    'TCP/IP and OSI model fundamentals',
+    'IP addressing and subnetting basics',
+    'Routing and switching concepts',
+    'DNS, DHCP, and client-server communication',
+    'Network security and intrusion detection',
+    'Network traffic classification through my NIDS project',
   ],
   journeyLabel: 'Journey Log',
   journey: [
