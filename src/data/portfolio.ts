@@ -3,9 +3,35 @@ export interface NavLink {
   label: string;
 }
 
-export interface StatItem {
-  label: string;
-  value: string;
+export interface HeroContent {
+  eyebrow: string;
+  title: string;
+  description: string;
+  primaryAction: { href: string; label: string };
+  secondaryAction: { href: string; label: string };
+}
+
+export interface FocusCard {
+  eyebrow: string;
+  title: string;
+  description: string;
+  stats: { label: string; value: string }[];
+}
+
+export interface AboutContent {
+  eyebrow: string;
+  title: string;
+  summary: string;
+  northStarLabel: string;
+  northStarText: string;
+}
+
+export interface SkillsSection {
+  eyebrow: string;
+  title: string;
+  skills: string[];
+  journeyLabel: string;
+  journey: string[];
 }
 
 export interface ContactLink {
@@ -14,30 +40,14 @@ export interface ContactLink {
   external?: boolean;
 }
 
-export const navLinks: NavLink[] = [
-  { href: '#about', label: 'About' },
-  { href: '#projects', label: 'Projects' },
-  { href: '#skills', label: 'Skills' },
-  { href: '#contact', label: 'Contact' },
-];
+export interface ContactSection {
+  eyebrow: string;
+  title: string;
+  description: string;
+  links: ContactLink[];
+}
 
-export const heroContent = {
-  eyebrow: 'Personal Portfolio',
-  title:
-    'A 3rd year CSE AIML student building skills through projects and hands-on learning.',
-  description:
-    'I am currently in my 6th semester of CSE with a specialization in AIML. I am interested in AI and ML, computer networks, and cybersecurity, and I use projects to keep learning and improving as a student engineer.',
-  primaryAction: {
-    href: '#projects',
-    label: 'View my work',
-  },
-  secondaryAction: {
-    href: '#contact',
-    label: "Let's connect",
-  },
-};
-
-export const focusCard = {
+export const focusCard: FocusCard = {
   eyebrow: 'Current Focus',
   title: 'Learning core technical skills through steady hands-on work.',
   description:
@@ -55,10 +65,10 @@ export const focusCard = {
       label: 'Build mindset',
       value: 'Simple code, practical learning, clear structure',
     },
-  ] satisfies StatItem[],
+  ],
 };
 
-export const aboutContent = {
+export const aboutContent: AboutContent = {
   eyebrow: 'About',
   title: 'A student portfolio focused on learning, growth, and real projects.',
   summary:
@@ -68,7 +78,7 @@ export const aboutContent = {
     'Keep learning consistently and grow into an engineer with strong skills in AIML, networking, and cybersecurity.',
 };
 
-export const skillsSection = {
+export const skillsSection: SkillsSection = {
   eyebrow: 'Skills',
   title: 'Areas I am studying and improving through practice.',
   skills: [
@@ -87,7 +97,7 @@ export const skillsSection = {
   ],
 };
 
-export const contactSection = {
+export const contactSection: ContactSection = {
   eyebrow: 'Contact',
   title: "Let's connect and grow through learning and opportunities.",
   description:
@@ -103,5 +113,5 @@ export const contactSection = {
       label: 'GitHub',
       external: true,
     },
-  ] satisfies ContactLink[],
+  ],
 };

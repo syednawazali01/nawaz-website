@@ -1,15 +1,16 @@
-import { skillsSection } from '../../data/portfolio';
+import { skillsSection } from '../data/portfolio';
 
-export default function SkillsSection() {
+export function Skills() {
   return (
-    <section className="section split-section" id="skills">
+    <section id="skills" className="skills-section">
       <div className="section-heading">
         <p className="eyebrow">{skillsSection.eyebrow}</p>
         <h2>{skillsSection.title}</h2>
       </div>
 
-      <div className="split-grid">
-        <article className="panel">
+      <div className="skills-grid">
+        <article className="skill-panel">
+          <span className="panel-label">Core Focus</span>
           <ul className="skill-list">
             {skillsSection.skills.map((skill) => (
               <li key={skill}>{skill}</li>
@@ -17,7 +18,7 @@ export default function SkillsSection() {
           </ul>
         </article>
 
-        <article className="panel journal-panel">
+        <article className="skill-panel journal-panel">
           <span className="panel-label">{skillsSection.journeyLabel}</span>
           <ul className="journey-list">
             {skillsSection.journey.map((entry) => (

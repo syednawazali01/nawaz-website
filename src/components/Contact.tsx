@@ -1,11 +1,14 @@
-import { contactSection } from '../../data/portfolio';
+import { contactSection } from '../data/portfolio';
 
-export default function ContactSection() {
+export function Contact() {
   return (
-    <section className="section contact-section" id="contact">
-      <div className="contact-card">
+    <section id="contact" className="contact-section">
+      <div className="section-heading">
         <p className="eyebrow">{contactSection.eyebrow}</p>
         <h2>{contactSection.title}</h2>
+      </div>
+
+      <div className="contact-content">
         <p>{contactSection.description}</p>
 
         <div className="contact-links">

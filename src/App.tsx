@@ -1,26 +1,32 @@
-import AboutSection from './components/sections/AboutSection';
-import ContactSection from './components/sections/ContactSection';
-import Header from './components/sections/Header';
-import HeroSection from './components/sections/HeroSection';
-import Projects from './components/Projects';
-import SkillsSection from './components/sections/SkillsSection';
+import { NavLink } from './data/links';
+import { Hero } from './components/Hero';
+import { Projects } from './components/Projects';
+import { About } from './components/About';
+import { Skills } from './components/Skills';
+import { Contact } from './components/Contact';
+import './styles.css';
 
 function App() {
   return (
-    <div className="page-shell">
-      <div className="page-glow page-glow-left" />
-      <div className="page-glow page-glow-right" />
+    <main id="hero" className="page-shell">
+      <header className="site-header">
+        <a className="brand" href="#hero">
+          <span className="mark">N</span>
+          <span>Nawaz Net</span>
+        </a>
+        <nav className="site-nav" aria-label="Primary navigation">
+          {NavLink.map((link) => (
+            <a key={link.href} href={link.href}>{link.label}</a>
+          ))}
+        </nav>
+      </header>
 
-      <Header />
-
-      <main id="top">
-        <HeroSection />
-        <AboutSection />
-        <Projects />
-        <SkillsSection />
-        <ContactSection />
-      </main>
-    </div>
+      <Hero />
+      <Projects />
+      <About />
+      <Skills />
+      <Contact />
+    </main>
   );
 }
 
